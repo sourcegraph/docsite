@@ -10,7 +10,7 @@ require (
 	github.com/sourcegraph/jsonschemadoc v0.0.0-20190214000648-1850b818f08c
 	github.com/yuin/goldmark v1.5.4
 	github.com/yuin/goldmark-highlighting v0.0.0-20220208100518-594be1970594
-	golang.org/x/net v0.0.0-20191119073136-fc4aabc6c914
+	golang.org/x/net v0.64.0
 	golang.org/x/tools v0.0.0-20191122071640-df8e87c2cec0
 	gopkg.in/yaml.v2 v2.3.0
 )
@@ -22,6 +22,4 @@ require (
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
-go 1.21
-
-toolchain go1.23.2
+go 1.26.0
